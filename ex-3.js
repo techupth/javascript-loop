@@ -2,5 +2,12 @@
 let scores = [100, 20, 3, 1000];
 let minScore;
 // Start coding here
-
+//หาแนนสอบน้อย
+for (let i = 0; i < scores.length; i++) {
+    if (minScore === undefined) {
+        minScore = scores[i];
+    } else if (minScore > scores[i]) {
+        minScore = scores[i];
+    }
+}
 console.log(minScore);
